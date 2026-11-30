@@ -1,10 +1,7 @@
 {
-  "asof": "2026-11-27",
-  "next_session": "2026-11-30",
+  "asof": "2026-11-30",
+  "next_session": "2026-12-01",
   "calendar": [
-    "2026-07-01",
-    "2026-07-02",
-    "2026-07-03",
     "2026-07-06",
     "2026-07-07",
     "2026-07-08",
@@ -130,8 +127,8 @@
     "2026-12-31"
   ],
   "quality": {
-    "asof": "2026-11-27",
-    "checked_at": "2026-11-28T03:21:12.029672+08:00",
+    "asof": "2026-11-30",
+    "checked_at": "2026-12-01T07:25:42.640356+08:00",
     "active": 3194,
     "fresh": 3194,
     "coverage": 1.0,
@@ -140,341 +137,421 @@
     "ready": true
   },
   "symbols": {
+    "sh.600019": {
+      "date": "2026-11-30",
+      "close": 6.06,
+      "preclose": 6.05,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
     "sh.600127": {
-      "date": "2026-11-27",
-      "close": 9.14,
-      "preclose": 9.41,
+      "date": "2026-11-30",
+      "close": 9.7,
+      "preclose": 9.14,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": false
     },
-    "sh.600177": {
-      "date": "2026-11-27",
-      "close": 9.07,
-      "preclose": 9.16,
-      "isST": 0,
-      "tradestatus": 1,
-      "yesterday_limit_up": false
-    },
-    "sh.600206": {
-      "date": "2026-11-27",
-      "close": 40.58,
-      "preclose": 36.89,
-      "isST": 0,
-      "tradestatus": 1,
-      "yesterday_limit_up": true
-    },
-    "sh.600330": {
-      "date": "2026-11-27",
-      "close": 14.48,
-      "preclose": 13.16,
-      "isST": 0,
-      "tradestatus": 1,
-      "yesterday_limit_up": true
-    },
-    "sh.600368": {
-      "date": "2026-11-27",
-      "close": 4.17,
-      "preclose": 4.08,
+    "sh.600281": {
+      "date": "2026-11-30",
+      "close": 4.05,
+      "preclose": 3.98,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": false
     },
     "sh.600371": {
-      "date": "2026-11-27",
-      "close": 11.16,
-      "preclose": 11.57,
-      "isST": 0,
-      "tradestatus": 1,
-      "yesterday_limit_up": false
-    },
-    "sh.600641": {
-      "date": "2026-11-27",
-      "close": 27.76,
-      "preclose": 25.24,
+      "date": "2026-11-30",
+      "close": 12.28,
+      "preclose": 11.16,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": true
     },
     "sh.600869": {
-      "date": "2026-11-27",
-      "close": 12.41,
-      "preclose": 11.29,
+      "date": "2026-11-30",
+      "close": 13.3,
+      "preclose": 12.41,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": false
     },
-    "sh.601005": {
-      "date": "2026-11-27",
-      "close": 1.11,
-      "preclose": 1.09,
+    "sh.601158": {
+      "date": "2026-11-30",
+      "close": 4.07,
+      "preclose": 4.13,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sh.601186": {
+      "date": "2026-11-30",
+      "close": 5.77,
+      "preclose": 5.78,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": false
     },
     "sh.601669": {
-      "date": "2026-11-27",
-      "close": 4.38,
-      "preclose": 4.3,
+      "date": "2026-11-30",
+      "close": 4.4,
+      "preclose": 4.38,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sh.601880": {
+      "date": "2026-11-30",
+      "close": 1.45,
+      "preclose": 1.47,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sh.601997": {
+      "date": "2026-11-30",
+      "close": 5.82,
+      "preclose": 5.87,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": false
     },
     "sh.603050": {
-      "date": "2026-11-27",
-      "close": 12.37,
-      "preclose": 11.73,
+      "date": "2026-11-30",
+      "close": 12.93,
+      "preclose": 12.37,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": false
     },
     "sh.603052": {
-      "date": "2026-11-27",
-      "close": 32.26,
-      "preclose": 29.33,
+      "date": "2026-11-30",
+      "close": 35.49,
+      "preclose": 32.26,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": true
     },
-    "sh.603067": {
-      "date": "2026-11-27",
-      "close": 18.82,
-      "preclose": 17.11,
-      "isST": 0,
-      "tradestatus": 1,
-      "yesterday_limit_up": true
-    },
-    "sh.603083": {
-      "date": "2026-11-27",
-      "close": 105.63,
-      "preclose": 96.03,
-      "isST": 0,
-      "tradestatus": 1,
-      "yesterday_limit_up": true
-    },
-    "sh.603124": {
-      "date": "2026-11-27",
-      "close": 68.02,
-      "preclose": 61.84,
-      "isST": 0,
-      "tradestatus": 1,
-      "yesterday_limit_up": true
-    },
-    "sh.603186": {
-      "date": "2026-11-27",
-      "close": 125.25,
-      "preclose": 113.86,
-      "isST": 0,
-      "tradestatus": 1,
-      "yesterday_limit_up": true
-    },
-    "sh.603213": {
-      "date": "2026-11-27",
-      "close": 13.97,
-      "preclose": 12.7,
-      "isST": 0,
-      "tradestatus": 1,
-      "yesterday_limit_up": true
-    },
-    "sh.603230": {
-      "date": "2026-11-27",
-      "close": 9.4,
-      "preclose": 9.12,
+    "sh.603110": {
+      "date": "2026-11-30",
+      "close": 15.63,
+      "preclose": 14.42,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": false
     },
-    "sh.603328": {
-      "date": "2026-11-27",
-      "close": 10.13,
-      "preclose": 9.31,
+    "sh.603124": {
+      "date": "2026-11-30",
+      "close": 74.82,
+      "preclose": 68.02,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": true
+    },
+    "sh.603167": {
+      "date": "2026-11-30",
+      "close": 7.54,
+      "preclose": 7.63,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": false
     },
     "sh.603505": {
-      "date": "2026-11-27",
-      "close": 10.69,
-      "preclose": 10.05,
+      "date": "2026-11-30",
+      "close": 10.93,
+      "preclose": 10.69,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sh.603578": {
+      "date": "2026-11-30",
+      "close": 8.36,
+      "preclose": 8.04,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": false
     },
     "sh.603650": {
-      "date": "2026-11-27",
-      "close": 48.51,
-      "preclose": 44.1,
+      "date": "2026-11-30",
+      "close": 52.49,
+      "preclose": 48.51,
       "isST": 0,
       "tradestatus": 1,
-      "yesterday_limit_up": true
+      "yesterday_limit_up": false
     },
     "sh.603733": {
-      "date": "2026-11-27",
-      "close": 14.54,
-      "preclose": 14.0,
+      "date": "2026-11-30",
+      "close": 14.72,
+      "preclose": 14.54,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": false
     },
     "sh.603738": {
-      "date": "2026-11-27",
-      "close": 21.43,
-      "preclose": 19.48,
+      "date": "2026-11-30",
+      "close": 23.32,
+      "preclose": 21.43,
       "isST": 0,
       "tradestatus": 1,
-      "yesterday_limit_up": true
+      "yesterday_limit_up": false
     },
     "sh.603800": {
-      "date": "2026-11-27",
-      "close": 30.68,
-      "preclose": 27.89,
+      "date": "2026-11-30",
+      "close": 33.4,
+      "preclose": 30.68,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sh.603880": {
+      "date": "2026-11-30",
+      "close": 6.11,
+      "preclose": 5.55,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": true
     },
     "sh.603936": {
-      "date": "2026-11-27",
-      "close": 12.64,
-      "preclose": 11.49,
+      "date": "2026-11-30",
+      "close": 13.55,
+      "preclose": 12.64,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sh.603950": {
+      "date": "2026-11-30",
+      "close": 30.38,
+      "preclose": 27.62,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": true
+    },
+    "sh.603976": {
+      "date": "2026-11-30",
+      "close": 20.51,
+      "preclose": 19.89,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sh.603979": {
+      "date": "2026-11-30",
+      "close": 49.3,
+      "preclose": 49.28,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sh.605100": {
+      "date": "2026-11-30",
+      "close": 18.88,
+      "preclose": 17.49,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sh.605118": {
+      "date": "2026-11-30",
+      "close": 25.58,
+      "preclose": 23.25,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": true
     },
     "sh.605376": {
-      "date": "2026-11-27",
-      "close": 64.68,
-      "preclose": 58.8,
+      "date": "2026-11-30",
+      "close": 71.15,
+      "preclose": 64.68,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": true
+    },
+    "sz.000011": {
+      "date": "2026-11-30",
+      "close": 6.76,
+      "preclose": 6.59,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sz.000089": {
+      "date": "2026-11-30",
+      "close": 6.44,
+      "preclose": 6.5,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sz.000520": {
+      "date": "2026-11-30",
+      "close": 2.65,
+      "preclose": 2.62,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sz.000598": {
+      "date": "2026-11-30",
+      "close": 7.33,
+      "preclose": 7.32,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
     },
     "sz.000935": {
-      "date": "2026-11-27",
-      "close": 15.52,
-      "preclose": 14.11,
+      "date": "2026-11-30",
+      "close": 16.19,
+      "preclose": 15.52,
       "isST": 0,
       "tradestatus": 1,
-      "yesterday_limit_up": true
+      "yesterday_limit_up": false
+    },
+    "sz.000960": {
+      "date": "2026-11-30",
+      "close": 21.53,
+      "preclose": 20.57,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sz.001213": {
+      "date": "2026-11-30",
+      "close": 3.41,
+      "preclose": 3.42,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
     },
     "sz.001267": {
-      "date": "2026-11-27",
-      "close": 19.99,
-      "preclose": 18.17,
+      "date": "2026-11-30",
+      "close": 21.73,
+      "preclose": 19.99,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sz.001326": {
+      "date": "2026-11-30",
+      "close": 61.65,
+      "preclose": 56.55,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sz.002029": {
+      "date": "2026-11-30",
+      "close": 6.82,
+      "preclose": 6.64,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sz.002046": {
+      "date": "2026-11-30",
+      "close": 33.14,
+      "preclose": 30.13,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": true
     },
-    "sz.001389": {
-      "date": "2026-11-27",
-      "close": 90.61,
-      "preclose": 82.37,
+    "sz.002066": {
+      "date": "2026-11-30",
+      "close": 11.21,
+      "preclose": 10.83,
       "isST": 0,
       "tradestatus": 1,
-      "yesterday_limit_up": true
+      "yesterday_limit_up": false
     },
-    "sz.002134": {
-      "date": "2026-11-27",
-      "close": 16.58,
-      "preclose": 15.25,
+    "sz.002240": {
+      "date": "2026-11-30",
+      "close": 17.84,
+      "preclose": 17.04,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": false
     },
     "sz.002487": {
-      "date": "2026-11-27",
-      "close": 26.09,
-      "preclose": 24.32,
+      "date": "2026-11-30",
+      "close": 27.47,
+      "preclose": 26.09,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": false
-    },
-    "sz.002631": {
-      "date": "2026-11-27",
-      "close": 7.9,
-      "preclose": 7.18,
-      "isST": 0,
-      "tradestatus": 1,
-      "yesterday_limit_up": true
     },
     "sz.002636": {
-      "date": "2026-11-27",
-      "close": 51.46,
-      "preclose": 46.78,
-      "isST": 0,
-      "tradestatus": 1,
-      "yesterday_limit_up": true
-    },
-    "sz.002647": {
-      "date": "2026-11-27",
-      "close": 6.44,
-      "preclose": 5.85,
-      "isST": 0,
-      "tradestatus": 1,
-      "yesterday_limit_up": true
-    },
-    "sz.002849": {
-      "date": "2026-11-27",
-      "close": 12.5,
-      "preclose": 11.38,
+      "date": "2026-11-30",
+      "close": 56.15,
+      "preclose": 51.46,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": false
     },
-    "sz.002859": {
-      "date": "2026-11-27",
-      "close": 36.0,
-      "preclose": 32.73,
+    "sz.002695": {
+      "date": "2026-11-30",
+      "close": 7.8,
+      "preclose": 7.71,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sz.002696": {
+      "date": "2026-11-30",
+      "close": 7.4,
+      "preclose": 7.0,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sz.002811": {
+      "date": "2026-11-30",
+      "close": 13.89,
+      "preclose": 13.39,
+      "isST": 0,
+      "tradestatus": 1,
+      "yesterday_limit_up": false
+    },
+    "sz.002849": {
+      "date": "2026-11-30",
+      "close": 13.75,
+      "preclose": 12.5,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": true
     },
-    "sz.002913": {
-      "date": "2026-11-27",
-      "close": 69.27,
-      "preclose": 62.97,
+    "sz.002859": {
+      "date": "2026-11-30",
+      "close": 39.34,
+      "preclose": 36.0,
       "isST": 0,
       "tradestatus": 1,
-      "yesterday_limit_up": true
+      "yesterday_limit_up": false
     },
     "sz.002937": {
-      "date": "2026-11-27",
-      "close": 18.04,
-      "preclose": 16.44,
+      "date": "2026-11-30",
+      "close": 19.17,
+      "preclose": 18.04,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": false
     },
     "sz.002957": {
-      "date": "2026-11-27",
-      "close": 23.38,
-      "preclose": 21.25,
-      "isST": 0,
-      "tradestatus": 1,
-      "yesterday_limit_up": true
-    },
-    "sz.002980": {
-      "date": "2026-11-27",
-      "close": 68.73,
-      "preclose": 62.48,
-      "isST": 0,
-      "tradestatus": 1,
-      "yesterday_limit_up": true
-    },
-    "sz.002990": {
-      "date": "2026-11-27",
-      "close": 31.44,
-      "preclose": 28.58,
+      "date": "2026-11-30",
+      "close": 25.72,
+      "preclose": 23.38,
       "isST": 0,
       "tradestatus": 1,
       "yesterday_limit_up": true
     },
     "sz.003036": {
-      "date": "2026-11-27",
-      "close": 27.19,
-      "preclose": 24.72,
+      "date": "2026-11-30",
+      "close": 29.45,
+      "preclose": 27.19,
       "isST": 0,
       "tradestatus": 1,
-      "yesterday_limit_up": true
+      "yesterday_limit_up": false
     }
   }
 }
