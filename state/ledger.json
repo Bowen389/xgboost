@@ -1702,7 +1702,7 @@
       "buy_day": "2026-10-29"
     }
   },
-  "status": "BLOCKED 2026-12-03T05:36:11.097605+08:00: RuntimeError: BLOCKED: 前一交易日数据不完整或过期 (asof=2026-12-01, expected=2026-12-02)",
+  "status": "BLOCKED 2026-12-03T06:42:40.332339+08:00: RuntimeError: BLOCKED: 前一交易日数据不完整或过期 (asof=2026-12-01, expected=2026-12-02)",
   "sessions": {
     "2026-10-29_close": {
       "status": "skipped",
