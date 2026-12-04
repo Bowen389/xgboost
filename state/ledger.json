@@ -508,63 +508,53 @@
       ],
       "events": [],
       "cycle": "2026-10",
-      "nav": 196592.15,
+      "nav": 196811.15,
       "marks": {
         "sz.003036": {
-          "price": 29.82,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 29.7,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sh.600371": {
-          "price": 12.1,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 12.07,
+          "timestamp": "2026-12-04T09:39:46+08:00"
         },
         "sz.002937": {
-          "price": 18.96,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 19.0,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sh.603936": {
-          "price": 13.86,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 14.05,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sh.600127": {
-          "price": 9.11,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 9.14,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sh.603650": {
-          "price": 54.97,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 53.73,
+          "timestamp": "2026-12-04T09:39:44+08:00"
         },
         "sz.002957": {
-          "price": 27.25,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 27.5,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sh.603124": {
-          "price": 77.64,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 78.49,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sz.002859": {
-          "price": 41.45,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 41.5,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sh.603052": {
-          "price": 36.55,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 36.85,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         }
       },
       "snapshots": {},
       "closed_days": [],
       "valuation_stale": [],
-      "valued_at": "2026-12-03T20:49:55.588800+08:00",
+      "valued_at": "2026-12-04T09:39:49.829703+08:00",
       "target_budgets": {
         "sz.003036": {
           "code": "sz.003036",
@@ -1416,98 +1406,81 @@
       ],
       "events": [],
       "cycle": "2026-10",
-      "nav": 190400.4,
+      "nav": 190521.4,
       "marks": {
         "sh.603936": {
-          "price": 13.86,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 14.05,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sz.002957": {
-          "price": 27.25,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 27.5,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sz.002636": {
-          "price": 57.6,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 58.11,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sh.603733": {
-          "price": 14.86,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 14.72,
+          "timestamp": "2026-12-04T09:39:44+08:00"
         },
         "sh.603050": {
-          "price": 12.93,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 12.87,
+          "timestamp": "2026-12-04T09:39:42+08:00"
         },
         "sh.603800": {
-          "price": 34.85,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 35.23,
+          "timestamp": "2026-12-04T09:39:44+08:00"
         },
         "sz.001267": {
-          "price": 21.94,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 22.37,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sz.002937": {
-          "price": 18.96,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 19.0,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sz.003036": {
-          "price": 29.82,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 29.7,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sz.002487": {
-          "price": 27.04,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 27.07,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sz.000935": {
-          "price": 16.01,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 16.33,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sh.600869": {
-          "price": 13.59,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 13.66,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sz.002849": {
-          "price": 13.96,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 14.1,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sh.605376": {
-          "price": 82.1,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 81.95,
+          "timestamp": "2026-12-04T09:39:46+08:00"
         },
         "sh.603738": {
-          "price": 25.98,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 25.22,
+          "timestamp": "2026-12-04T09:39:44+08:00"
         },
         "sh.603052": {
-          "price": 36.55,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 36.85,
+          "timestamp": "2026-12-04T09:39:45+08:00"
         },
         "sh.603505": {
-          "price": 11.13,
-          "timestamp": "2026-12-03T15:00:00+08:00",
-          "source": "validated_daily_close"
+          "price": 10.9,
+          "timestamp": "2026-12-04T09:39:44+08:00"
         }
       },
       "snapshots": {},
       "closed_days": [],
       "valuation_stale": [],
-      "valued_at": "2026-12-03T20:49:55.588859+08:00",
+      "valued_at": "2026-12-04T09:39:49.829703+08:00",
       "target_budgets": {
         "sz.001389": {
           "code": "sz.001389",
@@ -1673,7 +1646,7 @@
       "buy_day": "2026-10-29"
     }
   },
-  "status": "公开数据准备完成，截至2026-12-03；下个交易日2026-12-04。未产生任何模拟成交。",
+  "status": "2026-12-04 open执行窗口结束；成交及未成交原因已写入独立账本。",
   "sessions": {
     "2026-10-29_close": {
       "status": "skipped",
@@ -1899,6 +1872,11 @@
       "status": "skipped",
       "at": "2026-12-03T15:53:32.340278+08:00",
       "message": "close任务延迟至2026-12-03T15:53:32.340278+08:00，已错过窗口；跳过，不补记成交。"
+    },
+    "2026-12-04_open": {
+      "status": "completed",
+      "at": "2026-12-04T09:40:01.448663+08:00",
+      "message": "执行窗口结束；成交及未成交原因已写入独立账本。"
     }
   }
 }
