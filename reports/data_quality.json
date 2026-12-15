@@ -1,8 +1,8 @@
 {
-  "asof": "2026-12-11",
-  "checked_at": "2026-12-12T11:03:07.373038+08:00",
-  "active": 3194,
-  "fresh": 3194,
+  "asof": "2026-12-14",
+  "checked_at": "2026-12-15T14:53:38.435379+08:00",
+  "active": 3193,
+  "fresh": 3193,
   "coverage": 1.0,
   "failures": [],
   "source": "BaoStock raw daily adjustflag=3",
