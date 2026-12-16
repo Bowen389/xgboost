@@ -1737,7 +1737,7 @@
       ]
     }
   },
-  "status": "BLOCKED 2026-12-16T23:40:09.748571+08:00: RuntimeError: close任务延迟至2026-12-16T23:40:09.744115+08:00，已错过窗口；跳过，不补记成交。",
+  "status": "BLOCKED 2026-12-17T01:26:04.624007+08:00: RuntimeError: BLOCKED: 前一交易日数据不完整或过期 (asof=2026-12-15, expected=2026-12-16)",
   "sessions": {
     "2026-10-29_close": {
       "status": "skipped",
