@@ -1,10 +1,23 @@
 {
   "asof": "2026-12-17",
-  "checked_at": "2026-12-18T00:16:41.511593+08:00",
-  "active": 3193,
+  "checked_at": "2026-12-18T00:20:32.604177+08:00",
+  "started_at": "2026-12-18T00:19:55.952608+08:00",
+  "active": 3194,
   "fresh": 3193,
-  "coverage": 1.0,
-  "failures": [],
-  "source": "BaoStock raw daily adjustflag=3",
+  "coverage": 0.9996869129618033,
+  "failures": [
+    {
+      "code": "sz.002717",
+      "error": "JSONDecodeError: No value to decode"
+    }
+  ],
+  "excluded_ever_ST": 721,
+  "source": "Sina HTTPS",
+  "primary_error": "RuntimeError: Data coverage blocked: 206/206; see reports/data_quality.json",
+  "limitations": [
+    "Current master omits already delisted stocks: survivorship bias in reconstructed training.",
+    "Historical daily ST dates missing: securities with any ST/PT/delisting name in disclosed history are conservatively excluded in full.",
+    "Listing age uses earliest observed trading bar; may conservatively delay eligibility."
+  ],
   "ready": true
 }
